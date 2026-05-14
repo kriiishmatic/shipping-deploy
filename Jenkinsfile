@@ -1,4 +1,4 @@
-@Library('jenkins-shared-library') _
+@Library('jenkins-shared-library-NJP') _
 
 // Parameters must be declared before any pipeline logic executes
 properties([
@@ -10,7 +10,7 @@ properties([
 
 // Build configMap from params (with safe defaults)
 def configMap = [
-  project    : "roboshop",
+  project    : "stackly",
   component  : "shipping",
   deploy_to: (params.deploy_to       ?: 'dev'),
   appVersion : (params.appVersion)
